@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS AI",
+  "description": "Multimodal AI intelligence system for unified analysis of text, image, audio, and video inputs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
